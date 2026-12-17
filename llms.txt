@@ -1,8 +1,0 @@
-# Sharp
-
-> Sharp is a free daily thinking trainer on the web. It teaches how to think, not what to think, through short, hard 6-question lessons, plus 10-question quizzes for school subjects in grades 6 to 12.
-
-- Site: https://sharp-thinking.levtheduck.workers.dev/
-- About, how scoring works, and a sample question: https://sharp-thinking.levtheduck.workers.dev/about
-
-Each lesson has one question of each kind: Spot the flaw (fallacies and statistics tricks), Cause or not? (correlation versus causation), Logic (puzzles that defeat intuition), Estimate (numbers scored by how many times off you are) and How sure are you? (true or false plus a confidence level, scored so honest confidence always scores best) and What would you check? (pick the question or fact that would really test a claim). Players get a score out of 100, a thinking rating, a streak and a shareable result. Up to 3 lessons a day, the same for everyone. No account, no ads, and progress stays on the player's device.

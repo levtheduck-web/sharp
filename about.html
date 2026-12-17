@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Sharp: how it works</title>
+<meta name="description" content="What Sharp is, the five thinking skills it trains, how each question is scored, and a sample question with its explanation.">
+<link rel="canonical" href="https://sharp-thinking.levtheduck.workers.dev/about">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--page:#f2f4fb;--card:#fff;--ink:#0b0d14;--soft:#596079;--line:#e1e5f2;--zone:#eef2ff;--blue:#1240e0;--link:#1240e0}
+@media (prefers-color-scheme:dark){:root{--page:#070a14;--card:#10152b;--ink:#eceff8;--soft:#9aa1bd;--line:#232c52;--zone:#172045;--link:#93a9ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+header{background:var(--blue);color:#fff;padding:14px 16px}header a{color:#fff;text-decoration:none;font:700 22px "Space Grotesk",Inter,sans-serif}
+main{max-width:720px;margin:24px auto;padding:0 12px}
+article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4.5vw,36px)}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.15}h1{font-size:clamp(30px,6vw,42px);margin:0 0 12px}h2{font-size:23px;margin:30px 0 8px}
+p,li{color:var(--ink)}.soft{color:var(--soft)}a{color:var(--link)}
+.box{background:var(--zone);border-radius:14px;padding:14px 18px;margin:10px 0}
+.cta{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;border-radius:14px;padding:13px 24px;margin-top:8px}
+</style>
+</head>
+<body>
+<header><a href="./">Sharp</a></header>
+<main><article>
+<h1>Train how you think, not what to think.</h1>
+<p>Sharp is a free daily thinking trainer that runs in any web browser. Each lesson is five short, hard questions built around the reasoning mistakes that catch smart people out. Lessons are the same for everyone each day, so friends can compare scores. You can do up to three lessons a day.</p>
+<p>Sharp never tells you what to believe. It trains the habits behind good judgement: checking evidence, spotting tricks, and knowing how sure to be.</p>
+<a class="cta" href="./">Start today's lesson</a>
+
+<h2>The five skills</h2>
+<ol>
+<li><b>Spot the flaw.</b> Find the hidden mistake in an argument, a statistic or an AI answer: Simpson's paradox, base-rate neglect, survivorship bias, cherry-picked charts, moving goalposts and more.</li>
+<li><b>Cause or not?</b> Tell real causes from links that only look like them: confounders, reverse causation, regression to the mean, selection effects and the experiments that separate them.</li>
+<li><b>Logic.</b> Probability, deduction and maths puzzles where the answer that pops into your head is usually wrong.</li>
+<li><b>Estimate.</b> Work out a number without looking it up, by breaking it into steps you already know.</li>
+<li><b>How sure are you?</b> Decide whether a surprising claim is true or false, then say how confident you are.</li>
+</ol>
+
+<h2>How scoring works</h2>
+<p>Every question is worth up to 20 points, so a lesson is scored out of 100.</p>
+<ul>
+<li><b>Multiple choice:</b> 20 points for the right answer. Every wrong option is a mistake a real person might make, and the right answer isn't given away by being the longest.</li>
+<li><b>Estimates:</b> scored by how many times off you are, not by the raw difference. Exactly right scores 20, twice too high or too low scores 14, and ten times off scores 0.</li>
+<li><b>Confidence:</b> a proper scoring rule. Saying 95% sure earns +19.8 if you're right but costs 52.2 if you're wrong, while 50% (a pure guess) scores 0 either way. Your best strategy is always to state exactly how sure you really are.</li>
+</ul>
+<p>Your <b>thinking rating</b> starts at 1000 and moves after every lesson, much like a chess rating: beating the expected score raises it, and falling short lowers it. A <b>streak</b> counts the days in a row you've played.</p>
+
+<h2>A sample question</h2>
+<div class="box">
+<p><b>Logic.</b> A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. Most people's first answer for the ball is 10 cents. What does the ball cost?</p>
+<p><b>Answer:</b> 5 cents. If the ball were 10 cents, the bat would be $1.10 and the total $1.20. Sharp's lessons are full of questions like this, where the quick answer feels right but isn't.</p>
+</div>
+
+<h2>Privacy</h2>
+<p>No account, no ads and no tracking. Your rating, streak and answers are saved only in your own browser.</p>
+<p class="soft">Sharp is an early version. New lessons appear every day at midnight.</p>
+</article></main>
+</body>
+</html>
